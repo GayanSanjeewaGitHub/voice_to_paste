@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice to Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 Voice to Text</h1>
+        <p class="subtitle">Click Start to begin listening. Speak clearly into your microphone.</p>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">
+                <span class="icon">▶</span> Start Listening
+            </button>
+            <button id="stopBtn" class="btn btn-stop" disabled>
+                <span class="icon">⏹</span> Stop Listening
+            </button>
+        </div>
+
+        <div class="status" id="status">Ready</div>
+
+        <div class="text-output-container">
+            <div class="text-output" id="textOutput" contenteditable="true">
+                Your transcribed text will appear here...
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="copyBtn" class="btn btn-secondary">
+                📋 Copy Text
+            </button>
+            <button id="clearBtn" class="btn btn-secondary">
+                🗑️ Clear Text
+            </button>
+        </div>
+
+        <div class="info">
+            <p><strong>Note:</strong> This tool uses your browser's Web Speech API. Works best in Chrome, Edge, and Safari.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
